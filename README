@@ -1,122 +1,91 @@
-# 🚀 AI-Powered Autonomous EOD Simulation
+# 🚀 EOD-AI: Autonomous Bomb Disposal Simulation
 
-> Building safer, smarter systems for high-risk environments using AI + OpenEnv + Unity
+> Training intelligent agents to operate in high-risk environments — so humans don’t have to.
 
 ---
 
 ## 🚨 Problem Statement
 
-In high-risk environments such as bomb disposal zones and disaster areas, human intervention is dangerous and often life-threatening.
+In high-risk environments such as bomb disposal zones, disaster sites, and search-and-rescue operations, human intervention is extremely dangerous and often life-threatening.
 
-Traditional systems:
-- Require manual control  
-- Lack intelligent decision-making  
-- Depend heavily on human input  
+Traditional approaches rely on:
+- Manual inspection  
+- Remote-controlled systems  
+- Human decision-making under stress  
 
-There is a need for **autonomous systems** that can:
-- Explore unknown environments  
-- Analyze threats intelligently  
-- Execute actions safely  
+These systems:
+- Lack real-time intelligence  
+- Require continuous supervision  
+- Are prone to human error  
+
+There is a critical need for intelligent systems that can:
+- Autonomously explore unknown environments  
+- Analyze threats using real-time feedback  
+- Execute safe and optimal decisions  
 
 ---
 
 ## ❓ Why This Problem?
 
-This problem directly impacts **human safety** in critical scenarios like:
+This problem directly impacts **human safety and emergency response efficiency**.
 
-- Bomb disposal (EOD)
-- Disaster response  
-- Search-and-rescue operations  
+Inspired by real-world scenarios:
+- 💣 Explosive Ordnance Disposal (EOD)  
+- 🚑 Disaster response (earthquakes, collapsed structures)  
+- 🛡️ Defense and security operations  
 
-Our goal is to move from:
-➡️ Remote-controlled systems  
-➡️ Intelligent autonomous agents  
+Most current systems are:
+- Remotely controlled  
+- Limited in adaptability  
+- Dependent on human decisions  
 
----
-
-## 💡 Our Solution
-
-We developed an **AI-driven environment simulation** where an agent performs:
-
-1. 🔍 Search — explores using signal feedback  
-2. 🧠 Analyze — confirms the threat  
-3. 💣 Defuse — executes safe action  
+👉 Our goal is to shift from  
+**Remote-Controlled Systems → Autonomous Intelligent Agents**
 
 ---
 
-## 🧠 Architecture
+## 💡 What is this project?
 
-```text
-Unity (3D Simulation)
-        ↓
-API Manager (HTTP)
-        ↓
-OpenEnv Backend
-        ↓
-Inference
+**EOD-AI** is an AI-driven simulation environment where an intelligent agent learns to locate and safely defuse bombs within a grid-based environment.
 
+Built for the **OpenEnv Hackathon** by Meta, Hugging Face, and PyTorch.
 
 ---
 
-## 🎮 Role of Unity
+## ⚙️ How It Works
 
-Unity acts as the **visualization engine**, converting abstract AI decisions into a real-time interactive simulation.
+- Agent explores an **8×8 grid environment**  
+- Detects signals to locate hidden bombs  
+- Scans bomb to receive wire hints  
+- LLM-based agent decides which wire to cut  
 
-It enables:
-- 🌍 Spatial environment representation  
-- 🎯 Clear phase transitions (Search → Analyze → Defuse)  
-- 📡 Visual signal feedback (low → high)  
-- 🎥 Enhanced demonstration for users  
-
----
-
-## ✨ Key Features
-
-- 🤖 Autonomous AI Agent  
-- 🧠 LLM-Based Decision Making  
-- 🎯 Multi-Phase Execution  
-- 📡 Signal-Based Navigation  
-- 🎮 Real-Time 3D Simulation  
-- 🔗 OpenEnv Integration  
+✔ Correct action → Bomb defused  
+❌ Wrong action → Explosion  
 
 ---
 
-## 🌍 Applications
+## 🎯 Difficulty Levels
 
-This system can be extended to:
-
-- 💣 Bomb detection & disposal  
-- 🚑 Disaster response  
-- 🛰️ Search-and-rescue operations  
-- 🏭 Industrial hazard monitoring  
+| Task | Timer | Hint Accuracy | Bombs |
+|------|------|--------------|------|
+| Easy | 30s | 100% | 1 |
+| Medium | 20s | 70% | 1 |
+| Hard | 15s | 30% | 2 |
 
 ---
 
-## 🛠️ Tech Stack
+## 🧮 Reward System
 
-- OpenEnv  
-- Python (Backend)  
-- OpenAI-Compatible API (LLM inference)  
-- Unity (C#)  
+| Action | Reward |
+|--------|--------|
+| Move closer | +2 |
+| Move away | -2 |
+| Find bomb | +50 |
+| Scan bomb | +5 |
+| Correct wire | +100 |
+| Wrong wire | -100 |
+| Each step | -1 |
 
 ---
 
 ## 📁 Project Structure
-backend/ → AI logic & environment
-unity/ → 3D simulation
-
-
----
-
-## 🎥 Demo
-
-👉 https://youtu.be/Fws1A-a7M3g
----
-
-## 🚀 Conclusion
-
-This project demonstrates how intelligent agents can operate in dangerous environments, reducing human risk and improving response efficiency.
-
----
-
-✨ Built for AI + OpenEnv Hackathon
