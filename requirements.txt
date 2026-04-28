@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openenv
+pydantic
+requests
+openai

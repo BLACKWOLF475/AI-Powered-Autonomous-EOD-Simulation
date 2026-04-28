@@ -1,0 +1,3 @@
+name: eod_env
+version: "1.0.0"
+description: EOD tactical training environment with search and defuse phases

@@ -1,0 +1,122 @@
+# 🚀 AI-Powered Autonomous EOD Simulation
+
+> Building safer, smarter systems for high-risk environments using AI + OpenEnv + Unity
+
+---
+
+## 🚨 Problem Statement
+
+In high-risk environments such as bomb disposal zones and disaster areas, human intervention is dangerous and often life-threatening.
+
+Traditional systems:
+- Require manual control  
+- Lack intelligent decision-making  
+- Depend heavily on human input  
+
+There is a need for **autonomous systems** that can:
+- Explore unknown environments  
+- Analyze threats intelligently  
+- Execute actions safely  
+
+---
+
+## ❓ Why This Problem?
+
+This problem directly impacts **human safety** in critical scenarios like:
+
+- Bomb disposal (EOD)
+- Disaster response  
+- Search-and-rescue operations  
+
+Our goal is to move from:
+➡️ Remote-controlled systems  
+➡️ Intelligent autonomous agents  
+
+---
+
+## 💡 Our Solution
+
+We developed an **AI-driven environment simulation** where an agent performs:
+
+1. 🔍 Search — explores using signal feedback  
+2. 🧠 Analyze — confirms the threat  
+3. 💣 Defuse — executes safe action  
+
+---
+
+## 🧠 Architecture
+
+```text
+Unity (3D Simulation)
+        ↓
+API Manager (HTTP)
+        ↓
+OpenEnv Backend
+        ↓
+Inference
+
+
+---
+
+## 🎮 Role of Unity
+
+Unity acts as the **visualization engine**, converting abstract AI decisions into a real-time interactive simulation.
+
+It enables:
+- 🌍 Spatial environment representation  
+- 🎯 Clear phase transitions (Search → Analyze → Defuse)  
+- 📡 Visual signal feedback (low → high)  
+- 🎥 Enhanced demonstration for users  
+
+---
+
+## ✨ Key Features
+
+- 🤖 Autonomous AI Agent  
+- 🧠 LLM-Based Decision Making  
+- 🎯 Multi-Phase Execution  
+- 📡 Signal-Based Navigation  
+- 🎮 Real-Time 3D Simulation  
+- 🔗 OpenEnv Integration  
+
+---
+
+## 🌍 Applications
+
+This system can be extended to:
+
+- 💣 Bomb detection & disposal  
+- 🚑 Disaster response  
+- 🛰️ Search-and-rescue operations  
+- 🏭 Industrial hazard monitoring  
+
+---
+
+## 🛠️ Tech Stack
+
+- OpenEnv  
+- Python (Backend)  
+- OpenAI-Compatible API (LLM inference)  
+- Unity (C#)  
+
+---
+
+## 📁 Project Structure
+backend/ → AI logic & environment
+unity/ → 3D simulation
+
+
+---
+
+## 🎥 Demo
+
+👉 https://youtu.be/Fws1A-a7M3g
+---
+
+## 🚀 Conclusion
+
+This project demonstrates how intelligent agents can operate in dangerous environments, reducing human risk and improving response efficiency.
+
+---
+
+✨ Built for AI + OpenEnv Hackathon
