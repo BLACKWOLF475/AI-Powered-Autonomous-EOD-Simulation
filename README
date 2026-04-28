@@ -89,3 +89,15 @@ Built for the **OpenEnv Hackathon** by Meta, Hugging Face, and PyTorch.
 ---
 
 ## 📁 Project Structure
+backend/
+├── inference.py # LLM-based decision making
+├── eod_env.py # Environment logic
+├── rl_agent.py # Agent learning logic
+├── tasks.py # Task definitions
+├── grader.py # Evaluation system
+├── openenv.yaml # Environment config
+├── Dockerfile # Deployment setup
+
+unity/
+├── Assets/
+├── Scripts/
